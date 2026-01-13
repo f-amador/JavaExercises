@@ -1,0 +1,4 @@
+1,Wireless Mouse,29.99
+2,Mechanical Keyboard,89.99
+3,27-inch Monitor,249.99
+4,Webcam,49.50
